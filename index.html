@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOCH CHRISTIAN SCHOOL</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">loch Christian</div>
+          <div class="menutoggle"id="menutoggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+            <ul class="nav-links"id="nav-links">
+                <li><a href="#"id="about-btn">About us</a></li>
+                <li><a href="#"id="apply-btn">Apply</a></li>
+                <li><a href="#"id="partnership-btn">Partner with us</a></li>
+                <li><a href="#"id="expansionplan-btn">Expansion plan</a> </li>
+            </ul>
+      </nav>
+    
+    <section class="hero">
+        <h1>WELCOME TO LOCH CHRISTIAN SCHOOL</h1>
+        <P>We reach out to the low cadre of the society and giving acces to quality education as an equalizer and also a foundation to a better future free from poverty</P>
+        <div class="milestone">
+            <div class="milestone-item">
+                <h2>120+</h2>
+                <p>Students Enrolled</p>
+            </div>
+            <div class="milestone-item">
+                <h2>6+</h2>
+                <p>Qualified Teachers</p>
+            </div>
+            <div class="milestone-item">
+                <h2>06+</h2>
+                <p>Years of Excellence</p>
+            </div>
+    </section>
+
+    <!--popup pages e.g about,aplication forms,partner with us forms,resources pages,expansion plan page-->
+    <section>
+      <div class="modal"id="about-modal">
+        <div class="modal-content">
+        <span class="close-button"id="close-button">&times;</span>    
+          <h2>About Loch Christian School</h2>
+             <p>
+              Nestled by the serene shores of Uhanya Beach, <strong>Loch Christian School</strong> stands
+              as a beacon of hope for young minds. We believe that every child — regardless of
+              background — deserves the chance to dream, discover, and lead with purpose.
+             </p>
+             <p>
+             Our mission is simple yet powerful: <em>to nurture brilliance where the world least
+             expects it.</em> Through the Competency-Based Curriculum, we don’t just teach — we
+             shape thinkers, creators, and compassionate leaders ready to transform their
+             communities and the future.
+             </p>
+        </div>     
+      </div>
+
+     <div class="modal" id="application-section-modal">
+     <div class="modal-content">
+       <span class="close-button" id="close-button">&times;</span>
+       <h2>Student Application Form</h2>
+       <p>Please fill out the form below to apply for admission at Loch Christian School.</p>
+   
+       <form action="https://formspree.io/f/mwpwlnjr" method="POST" class="application-form">
+         <label for="full-name">Full Name:</label>
+         <input type="text" id="full-name" name="Full Name" required>
+   
+         <label for="date-of-birth">Date of Birth:</label>
+         <input type="date" id="date-of-birth" name="Date of Birth" required>
+   
+         <label for="parent-name">Parent/Guardian Name:</label>
+         <input type="text" id="parent-name" name="Parent/Guardian Name" required>
+   
+         <label for="contact-info">Contact Information:</label>
+         <input type="text" id="contact-info" name="Contact Info" required>
+   
+         <label for="previous-school">Previous School (if applicable):</label>
+         <input type="text" id="previous-school" name="Previous School">
+   
+         <label for="additional-info">Additional Information:</label>
+         <textarea id="additional-info" name="Additional Info"></textarea>
+   
+         <button type="submit">Submit Application</button>
+       </form>
+     </div>
+    </div>
+
+
+      <!-- Partnership Modal -->
+   <section class="modal" id="partnership-modal">
+     <div class="modal-content">
+       <span class="close-button" id="close-button">&times;</span>
+       <h2>Partner With Us</h2>
+       <p>
+         Join us in empowering the next generation through quality education.
+         Whether through donations, volunteering, or long-term collaboration,
+         your partnership can help transform lives. Together, we can create
+         opportunities, dignity, and hope for children who deserve a brighter future.
+       </p>
+   
+       <form 
+         action="https://formspree.io/f/xldojwvr" 
+         method="POST" 
+         class="partnership-form"
+       >
+         <label for="organization-name">Organization Name:</label>
+         <input type="text" id="organization-name" name="organization-name" required>
+   
+         <label for="contact-person">Contact Person:</label>
+         <input type="text" id="contact-person" name="contact-person" required>
+   
+         <label for="contact-info">Contact Information:</label>
+         <input type="text" id="contact-info" name="contact-info" required>
+   
+         <label for="partnership-interest">Area of Partnership Interest:</label>
+         <textarea id="partnership-interest" name="partnership-interest" required></textarea>
+   
+         <button type="submit">Submit Partnership Inquiry</button>
+       </form>
+     </div>
+
+     <div class="modal" id="expansion-modal">
+     <div class="modal-content">
+       <span class="close-button" id="close-button">&times;</span>
+       <h2>Our Expansion Plan</h2>
+
+         <p>
+           <strong>Loch Christian School</strong> is growing — not just in numbers, 
+           but in vision. Our goal is to expand our facilities to serve more children 
+           across <strong>Siaya County</strong> and beyond.
+         </p>
+
+          <p>
+            The next phase of our journey includes building modern classrooms, 
+            a digital learning lab, and a safe playground to enhance both academic 
+            and emotional development. Every step brings us closer to giving 
+            every child the environment they deserve.
+          </p>
+
+          <div class="expansion-highlights">
+            <div class="highlight">
+              <i class="fas fa-school"></i>
+              <h4>New Classrooms</h4>
+              <p>Help us build spaces that nurture creativity and confidence.</p>
+            </div>
+            <div class="highlight">
+              <i class="fas fa-laptop"></i>
+              <h4>Digital Learning Lab</h4>
+              <p>Empowering students with technology and modern skills.</p>
+            </div>
+            <div class="highlight">
+              <i class="fas fa-child"></i>
+              <h4>Play & Growth Area</h4>
+              <p>Safe spaces for children to play, learn, and grow together.</p>
+            </div>
+          </div>
+
+           <p>
+             If you'd like to support our expansion — through materials, funds, or partnerships — 
+             please share your details below. Every act of kindness builds a brighter tomorrow.
+           </p>
+
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="support-form">
+              <label for="supporter-name">Full Name / Organization:</label>
+              <input type="text" id="supporter-name" name="Supporter Name" required>
+        
+              <label for="supporter-contact">Contact Information:</label>
+              <input type="text" id="supporter-contact" name="Contact Info" required>
+        
+              <label for="support-message">Message / Type of Support:</label>
+              <textarea id="support-message" name="Support Message" required></textarea>
+        
+              <button type="submit">Send Your Support</button>
+            </form>
+       </div>
+       </div>
+
+   </section>
+
+
+    <section class="main-content">
+        <div class="event-section">
+          <div class="event-carousel" id="event-carousel">
+            <div class="carousel-images">
+              <img src="img\loch img.jpg 4.jpg" alt="Event 1" class="active" />
+              <img src="img/loch event carousel.jpg.png" alt="Event 2" />
+              <img src="img/loch event pictorials.jpg3.jpg" alt="Event 3" />
+              <img src="img\loch img.jpg"alt="event 4"/>
+            </div>
+            <div class="carousel-caption">
+              <h2>🎓 School Events</h2>
+              <p>The 2025 Graduation Ceremony — nurturing dreamers and achievers for 2026 and beyond.</p>
+            </div>
+          </div>
+      
+          <aside class="sidebar">
+            <h2>Latest Updates!</h2>
+            <ul>
+              <li>Admissions open for the 2026 intake!</li>
+              <li>“Loch School is bridging the education gap for underprivileged children.”</li>
+              <li>Our Class 3 pupils can now read full storybooks on their own!</li>
+            </ul>
+          </aside>
+       </div>
+    </section>
+
+
+    <div class="photo-carousel"id="photo-carousel">
+        <img width="100" src="img\img.jpg 5.jpg"alt="image"/>
+        <img width="100" src="img\loch img.jpg"alt="image2"/>
+        <img width="100"src="img\loch img.jpg 4.jpg"alt="image3"/>
+        <img width="100"src="img\loch img.jpg2.jpg"alt=image4/>
+        <img width="100"src="img\img.jpg 5.jpg"alt="image5">
+    </div>
+
+   <section class="cards" id="staff-voices">
+     <h3>Voices from Our Team</h3>
+     <p class="intro-text">
+       At Loch Christian School, every teacher and staff member plays a vital role 
+       in shaping the future. Here’s what some of them have to say about our mission.
+     </p>
+
+      <div class="card-container">
+        <div class="card staff-card">
+          <img src="img\loch teacher1.jpg" alt="Teacher portrait">
+          <p>“Here, we don’t just teach — we transform lives through care, faith, and discipline.”</p>
+          <span>- Ms. Faith Kyalo , Head of Early Learning</span>
+        </div>
+    
+        <div class="card staff-card">
+          <img src="img\loch teacher2.jpg" alt="Teacher portrait">
+          <p>“It’s fulfilling to see children who once struggled now reading and leading with confidence.”</p>
+          <span>- Mr. Dennis Muema, Literacy Coordinator</span>
+        </div>
+    
+        <div class="card staff-card">
+          <img src="img\loch teacher3.jpg" alt="Teacher portrait">
+          <p>“We believe education is the seed of equality — and every day, we water that seed with hope.”</p>
+          <span>- Ms. Truphena Ababu, Class Teacher</span>
+        </div>
+       </div>
+   </section>
+
+
+    <section class="founder-section">
+      <div class="founder-container">
+       <div class="founder-image">
+         <img src="img/founder.jpg" alt="Founder of Loch Christian School">
+       </div>
+       <div class="founder-message">
+         <h2>Message from Our Founder</h2>
+         <p>
+           “At Loch Christian School, our mission goes beyond education — we believe in shaping destinies. 
+           Every child, regardless of background, deserves an opportunity to dream and to become. 
+           Through love, learning, and faith, we are building a foundation for a generation that will rise 
+           above poverty and become the change this world needs.”
+         </p>
+         <h3>- Lillian Wasonga, Founder</h3>
+       </div>
+     </div>
+    </section>
+
+    <section class="principal-section">
+      <div class="principal-container">
+        <div class="principal-message">
+          <h2>A Word from the Principal</h2>
+          <p>
+            “Education is not merely about passing exams — it is about igniting curiosity, nurturing character, 
+            and shaping a generation that believes in service, discipline, and innovation. 
+            At Loch Christian School, we are committed to raising learners who think critically, 
+            act responsibly, and lead courageously in their communities and beyond.”
+          </p>
+          <h3> MDM CHRISTINE OMONDI, School Principal</h3>
+        </div>
+    
+        <div class="principal-image">
+          <img src="img/principal.jpg" alt="Principal of Loch Christian School">
+        </div>
+      </div>
+    </section>
+
+   <footer>
+   <div class="footer-content">
+    <div class="footer-text">
+      &copy; 2025 Loch Christian School | All Rights Reserved
+    </div>
+
+    <div class="social-media-icons">
+      <a href="https://wa.me/254722629796" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="http://www.facebook.com/profile.php?id=100091984833799" target="_blank" aria-label="Facebook">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="https://instagram.com/lochchristianschool" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="mailto:lillianwasonga5@gmail.com" aria-label="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+   </div>
+   </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
